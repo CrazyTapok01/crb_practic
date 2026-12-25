@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Здоровье рядом — запись к врачу (учебный прототип)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <a class="logo" href="#home"><span>✚</span><div><b>Здоровье рядом</b><small>Сергиев Посад</small></div></a>
+  <nav id="nav"></nav>
+  <p class="note">Учебный прототип.<br>Не является официальным сайтом больницы.</p>
+</aside>
+<div class="page">
+  <header>
+    <h1 id="title"></h1>
+    <label>Роль<select id="role">
+      <option value="patient">Пациент</option>
+      <option value="registrar">Регистратор</option>
+      <option value="doctor">Врач</option>
+      <option value="admin">Администратор</option>
+    </select></label>
+    <label id="whoBox">Пользователь<select id="who"></select></label>
+  </header>
+  <main id="view"></main>
+</div>
+<div id="msg" role="status"></div>
+<dialog id="modal"><form method="dialog">
+  <p id="modalText"></p><textarea id="modalInput" rows="4"></textarea>
+  <div class="row end"><button class="ghost" value="no">Назад</button><button class="btn" value="yes">Подтвердить</button></div>
+</form></dialog>
+<script src="js/seed.js"></script>
+<script src="js/db.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
